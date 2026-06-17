@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+    <div class="2xl:container w-[90%] mx-auto">
+        <div class="flex flex-col justify-center items-center">
+            <div class="shadow-lg rounded-md h-56 w-96 flex flex-col justify-center">
+                <div class="flex flex-col justify-center items-center">
+                    <p id="counter" class="font-semibold text-xl m-2">Counter</p>
+                    <p id="numb" class="m-2 font-medium text-xl">0</p>
+                </div>
+            
+                <div class="flex flex-row justify-center items-center">
+                    <button id="addBtn" class="shadow-md px-8 py-1 bg-green-500 m-2">+</button>
+                    <button id="reset" class="shadow-md px-8 py-1 bg-gray-100 m-2">Reset</button>
+                    <button id="subBtn" class="shadow-md px-8 py-1 bg-red-500 m-2">-</button>
+                </div>
+           </div>
+        </div>
+    </div>
+
+
+        <script>
+
+            const counter = document.getElementById("counter")
+            const numb = document.getElementById("numb")
+            const addBtn = document.getElementById("addBtn")
+            const reset = document.getElementById("reset")
+            const subBtnn = document.getElementById("subBtn")
+
+            addBtn.addEventListener('click', ()=>{
+                console.log("addBtn clicked")
+                numb.textContent=parseInt(numb.textContent)+1
+                numb.style.color="green"
+            })
+
+
+            reset.addEventListener('click', ()=>{
+                console.log("addBtn clicked")
+                numb.textContent=0
+                numb.style.color="black"
+
+            })
+
+
+            subBtn.addEventListener('click', ()=>{
+                console.log("addBtn clicked")
+                numb.textContent=parseInt(numb.textContent)-1
+                numb.style.color="red"
+            })
+
+
+
+        </script>
+</body>
+</html>

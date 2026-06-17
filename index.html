@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="bg-[#1c1c1c] flex flex-col justify-center items-center" id="mainContainer">
+        <div class="">
+        <img src="https://ik.imagekit.io/4z8covdo9/Full%20stack/bulb-go-on-img.png" alt="Bulb-Image" id="bulb" class="h-72 translate-x-16">
+        <img src="https://ik.imagekit.io/4z8covdo9/Full%20stack/cat-img.png" alt="Cat-Image" id="cat" class="h-80">
+    </div>
+    <div class="rounded-lg shadow-md bg-slate-50 px-8 py-7 m-6">
+        <p id="para" class="flex justify-center text-[18px] font-semibold">Switch On</p>
+        <button class="bg-green-500 rounded-md px-7 py-1 m-3" id="Onbtn">ON</button>
+        <button class="bg-red-500 rounded-md px-7 py-1" id="Offbtn">OFF</button>
+    </div>
+    </div>
+    
+
+
+    <script>
+        const bulb = document.getElementById("bulb")
+        const cat= document.getElementById("cat")
+        const para = document.getElementById("para")
+        const Onbtn = document.getElementById("Onbtn")
+        const Offbtn = document.getElementById("Offbtn")
+
+
+        Onbtn.addEventListener("click", ()=>{
+            console.log("On Btn clicked")
+            para.textContent = "Switched ON"
+            bulb.src="https://ik.imagekit.io/4z8covdo9/Full%20stack/bulb-go-on-img.png"
+            cat.src="https://ik.imagekit.io/4z8covdo9/Full%20stack/cat-img.png"
+
+        })
+
+        Offbtn.addEventListener("click", ()=>{
+            console.log("Off Btn clicked")
+            para.textContent = "Switched OFF"
+            bulb.src="https://ik.imagekit.io/4z8covdo9/Full%20stack/bulb-go-off-img.png"
+            cat.src="https://ik.imagekit.io/4z8covdo9/Full%20stack/cat-eyes-img.png"
+            mainContainer.style.backgroundColor = "#1c1c1c";
+        })
+
+    </script>
+</body>
+</html>
